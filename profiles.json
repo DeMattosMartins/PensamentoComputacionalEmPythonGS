@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Mateus",
+    "descricao": "Estudante de Ciencias da Computação e estagiario",
+    "competencias": [
+      {
+        "nome": "TypeScript - Forte conhecimento na linguagem",
+        "nivel": 0
+      }
+    ]
+  },
+  {
+    "nome": "Gabriel",
+    "descricao": "Estudante de Ciencias da Computação e desenvolvedor Junior",
+    "competencias": [
+      {
+        "nome": "Python - Forte conhecimento na linguagem",
+        "nivel": 100
+      }
+    ]
+  },
+  {
+    "nome": "João Pedro",
+    "descricao": "Estudante de Ciencias da Computação",
+    "competencias": [
+      {
+        "nome": "IA e Prompt - Forte conhecimento em IA",
+        "nivel": 100
+      }
+    ]
+  }
+]
